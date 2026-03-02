@@ -219,7 +219,7 @@ fun LoginBody() {
                             activity.finish()
                         } else {
                             coroutineScope.launch {
-                                snackbarHostState.showSnackbar("Invalid login: $message")
+                                snackbarHostState.showSnackbar("Invalidd login: $message")
                             }
                         }
                     }
