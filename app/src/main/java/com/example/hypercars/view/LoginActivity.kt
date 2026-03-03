@@ -233,7 +233,7 @@ fun LoginBody() {
             }
 
             Text(
-                text = "Don't have an account, Signup",
+                text = "Dont have an account, Signup",
                 color = Color.White,
                 modifier = Modifier
                     .padding(top = 16.dp)
